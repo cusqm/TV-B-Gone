@@ -12,7 +12,9 @@ TV-B-Gone using esp32&amp;ir transmitter
 
 |Component|Pin|
 |:---:|---|
-|IR Transmitter|`GPIO3`-`GND`|
+|IR Transmitter1|`GPIO3`-`GND`|
+|IR Transmitter2|`GPIO5`-`GND`|
+|IR Transmitter3|`GPIO6`-`GND`|
 |Button|`GPIO4`-`GND`|
 
 ## quick Start
