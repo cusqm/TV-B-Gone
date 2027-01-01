@@ -25,12 +25,8 @@ git clone https://github.com/cusqm/TV-B-Gone.git
 
 ---
 
-1. Open `TV-B-Gone.ino` in the Arduino IDE.
-2. Select your ESP32 board and port.
-3. Click **Upload**.
-
 > [!TIP]
 > Set `REGION_US` to `0` for EU TV codes.
 
-> [!WARNING]
+> [!WARNING⚠️]
 > Use only on devices you own or have permission to control.
