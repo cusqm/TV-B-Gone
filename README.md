@@ -28,5 +28,5 @@ git clone https://github.com/cusqm/TV-B-Gone.git
 > [!TIP]
 > Set `REGION_US` to `0` for EU TV codes.
 
-> [!WARNING]⚠️
+> [!WARNING]
 > Use only on devices you own or have permission to control.
