@@ -5,7 +5,6 @@ TV-B-Gone using esp32&amp;ir transmitter
 
 ![Platform](https://img.shields.io/badge/platform-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Framework](https://img.shields.io/badge/Arduino-C%2B%2B-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey?style=for-the-badge)
 
 </div>
 
