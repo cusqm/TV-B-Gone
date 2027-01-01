@@ -22,7 +22,7 @@ TV-B-Gone using esp32&amp;ir transmitter
 git clone https://github.com/cusqm/TV-B-Gone.git
 ```
 
-[![BootJammer](https://img.shields.io/badge/BootJammer-View%20Source-black?style=for-the-badge&logo=arduino)](BootJammer.ino)
+[![TV-B-Gone.ino](https://img.shields.io/badge/BootJammer-View%20Source-black?style=for-the-badge&logo=arduino)](TV-B-Gone.ino)
 
 1. Open `TV-B-Gone.ino` in the Arduino IDE.
 2. Select your ESP32 board and port.
